@@ -16,7 +16,35 @@ window.LAB_CONTENT = {
       "20 Changwondaehak-ro, Uichang-gu, Changwon-si",
       "Gyeongsangnam-do 51140, Republic of Korea"
     ],
-    "coordinates": "35.24166760543003, 128.69939205921432"
+    "coordinates": "35.24166760543003, 128.69939205921432",
+    "homeTitle": [
+      "Corrosion",
+      "Research Group"
+    ],
+    "brandName": "Lee Corrosion Group",
+    "brandAffiliation": "Changwon National University",
+    "homeTitleScale": 100,
+    "homePIScale": 100,
+    "homeAffiliationScale": 100,
+    "brandScale": 100,
+    "homeImageScale": 100,
+    "researchImageScale": 100,
+    "campusImageScale": 100,
+    "memberTextScale": 100,
+    "publicationTextScale": 100,
+    "accessTextScale": 100,
+    "memberHeading": "Member",
+    "publicationHeading": "Publication",
+    "accessHeading": "Access",
+    "facultyHeading": "Faculty",
+    "studentsHeading": "Students",
+    "alumniHeading": "Alumni",
+    "buildingEn": "Engineering Building 2 ↗",
+    "buildingKo": "제2공학관",
+    "pointerX": 90.1,
+    "pointerY": 51.7,
+    "researchAlt": "Research overview: Observing is believing. Real-time visualization of localized corrosion initiation and propagation.",
+    "campusAlt": "Aerial campus map of Changwon National University"
   },
   "profile": {
     "name": "Assoc. Prof. Dr. Jun-Seob Lee",
@@ -118,6 +146,10 @@ window.LAB_CONTENT = {
             "period": "09.2026 – present"
           }
         ]
+      },
+      {
+        "degree": "B.Sc. students",
+        "people": []
       }
     ],
     "alumni": [

@@ -7,8 +7,8 @@ The site is static and published from `main` at the repository root. All public 
 
 - `publications`: year, title, citation and DOI. Put `null` for a DOI that is not yet available. The site sorts years automatically.
 - `profile`: PI name, education, career, and professional activities.
-- `members.students` / `members.alumni`: member names, Korean names and periods.
-- `site.homeImage`: empty by default. Set it to an image path such as `assets/home.jpg` after adding that image to this folder.
-- `assets/research.webp` and `assets/campus.webp`: replace these files when their photographs change. Use the same name or update the corresponding content field.
+- `members.students` / `members.alumni`: member names, Korean names and periods. B.Sc. students is an empty category until a student is added.
+- `site.homeImage`: empty by default. Use the private management editor to attach PNG/JPEG/WebP files and adjust image sizes, text, and font scales with a PC/mobile preview. An attached image is embedded in `content.js`, so no separate upload is required. Existing image paths under `assets/` remain supported.
+- Research and campus images can be changed using the same editor. If changing the campus photograph, adjust the building pointer position as needed.
 
 The website contains only information already public on the former Wix website. Source layout, CSS, and JavaScript are separate from the content file. No server, password, API key, or database is required.
