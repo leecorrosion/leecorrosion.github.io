@@ -49,7 +49,12 @@ window.LAB_CONTENT = {
       "pc": {
         "home-copy": {
           "x": 0
-        }
+        },
+        "member-heading": {},
+        "students-heading": {},
+        "research-image": {},
+        "publication-heading": {},
+        "access-heading": {}
       }
     }
   },
@@ -182,12 +187,12 @@ window.LAB_CONTENT = {
       },
       {
         "name": "Heng-Jie Zhu",
-        "korean": "주헝지애",
+        "korean": "",
         "period": "09.2023 – 06.2025 · M.Sc."
       },
       {
         "name": "Tian-Yuan Zhu",
-        "korean": "주투앤유앤",
+        "korean": "",
         "period": "09.2024 – 08.2026 · M.Sc."
       }
     ]
