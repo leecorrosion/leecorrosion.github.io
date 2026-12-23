@@ -56,7 +56,7 @@
           <div class="publications-layout">
             <aside aria-label="Publication years" class="yearnav" id="yearnav"></aside>
             <div class="papers">
-              <div class="pub-controls"><label class="sr-only" for="pub-search">Search publications</label><input id="pub-search" placeholder="Search title, author or journal" type="search"><label class="sr-only" for="pub-year">Publication year</label><select id="pub-year"><option value="all">All years</option></select></div>
+              <div class="pub-controls"><label class="sr-only" for="pub-search">Search publications</label><input id="pub-search" placeholder="Search publications" type="search"><label class="sr-only" for="pub-year">Publication year</label><select id="pub-year"><option value="all">All years</option></select></div>
               <div aria-live="polite" class="result-count" id="result-count"></div>
               <div id="paper-groups"></div>
               <p class="empty" id="no-results" hidden>No publications match your search.</p>
@@ -74,5 +74,5 @@
       <noscript><p class="noscript">Enable JavaScript to view the full research group website.</p></noscript>
     </main>
   </div>
-  <dialog class="image-dialog" aria-label="Research figure" id="image-dialog"><div class="dialog-bar"><strong>Research overview</strong><button type="button" id="close-image">Close</button></div><div class="dialog-image"><img id="expanded-image" alt="Expanded research overview"></div></dialog>
+  <dialog class="image-dialog" aria-label="Research figure" id="image-dialog"><div class="dialog-bar"><strong>Research overview</strong><div class="dialog-actions"><button type="button" id="zoom-image" aria-pressed="false">Zoom in</button><button type="button" id="close-image">Close</button></div></div><div class="dialog-image"><img id="expanded-image" alt="Expanded research overview"></div></dialog>
 </body></html>
