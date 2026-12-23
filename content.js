@@ -5,10 +5,10 @@ window.LAB_CONTENT = {
       "Corrosion",
       "Research Group"
     ],
-    "brandName": "Lee Corrosion Group",
+    "brandName": "Lee_Corrosion Group",
     "brandAffiliation": "Changwon National University",
-    "homeTitleScale": 100,
-    "homePIScale": 100,
+    "homeTitleScale": 115,
+    "homePIScale": 120,
     "homeAffiliationScale": 100,
     "brandScale": 100,
     "homeImageScale": 100,
