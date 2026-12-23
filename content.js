@@ -14,7 +14,7 @@ window.LAB_CONTENT = {
     "homeImageScale": 100,
     "researchImageScale": 100,
     "campusImageScale": 100,
-    "memberTextScale": 100,
+    "memberTextScale": 85,
     "publicationTextScale": 100,
     "accessTextScale": 100,
     "memberHeading": "Member",
@@ -54,7 +54,8 @@ window.LAB_CONTENT = {
         "students-heading": {},
         "research-image": {},
         "publication-heading": {},
-        "access-heading": {}
+        "access-heading": {},
+        "pi-identity": {}
       },
       "mobile": {
         "member-heading": {}
