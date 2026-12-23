@@ -55,6 +55,9 @@ window.LAB_CONTENT = {
         "research-image": {},
         "publication-heading": {},
         "access-heading": {}
+      },
+      "mobile": {
+        "member-heading": {}
       }
     }
   },
@@ -109,6 +112,10 @@ window.LAB_CONTENT = {
         "detail": "Committee Member, The Korean Society of Surface Science and Engineering"
       },
       {
+        "period": "01.2027 – present",
+        "detail": "Vice President, The Corrosion Science Society of Korea"
+      },
+      {
         "period": "01.2019 – present",
         "detail": "Editorial Board, Corrosion Science and Technology (SCOPUS)"
       },
@@ -119,10 +126,6 @@ window.LAB_CONTENT = {
       {
         "period": "10.2024 – present",
         "detail": "Editorial Board, Corrosion Engineering, Science and Technology (SCIE)"
-      },
-      {
-        "period": "01.2027 – present",
-        "detail": "Vice President, The Corrosion Science Society of Korea"
       }
     ]
   },
