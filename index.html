@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lee Corrosion Research Group, Department of Materials Science and Metallurgy, Changwon National University.">
+  <meta name="theme-color" content="#074f8b">
+  <title>Lee Corrosion Group · CWNU</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="site">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" data-page="home">
+          <img src="assets/cwnu_logo.webp" alt="CWNU" class="brand-logo" width="104" height="34">
+          <div class="brand-text"><div class="brand-name">Lee Corrosion Group</div><small>Changwon National University</small></div>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+          <a data-page="home" href="#home" aria-current="page">Home</a>
+          <a data-page="members" href="#members">Member</a>
+          <a data-page="research" href="#research">Research</a>
+          <a data-page="publications" href="#publications">Publication</a>
+          <a data-page="access" href="#access">Access</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page active" id="home" aria-label="Home">
+        <div class="home-layout">
+          <div class="home-copy">
+            <p class="home-pi" id="home-pi">Prof. Jun-Seob Lee’s</p>
+            <h1 class="home-name">Corrosion<br>Research Group</h1>
+            <p class="home-affiliation" id="home-affiliation">Department of Materials Science and Metallurgy<br>Changwon National University</p>
+          </div>
+          <div class="home-image-slot" id="home-image-slot" aria-hidden="true"></div>
+        </div>
+      </section>
+      <section class="page scroll-page" id="members" aria-label="Member" hidden>
+        <div class="page-wrap member-wrap">
+          <h1 class="page-title">Member</h1>
+          <section class="group-block faculty"><h2 class="group-label">Faculty</h2><div id="faculty-content"></div></section>
+          <section class="group-block students"><h2 class="group-label">Students</h2><div id="students-content"></div></section>
+          <section class="group-block alumni"><h2 class="group-label">Alumni</h2><div id="alumni-content" class="member-listing"></div></section>
+        </div>
+      </section>
+      <section class="page" id="research" aria-label="Research" hidden>
+        <div class="research-full"><button class="research-picture" id="enlarge-research" type="button" aria-label="Enlarge research figure"><img src="assets/research.webp" id="research-image" alt="Research overview: Observing is believing. Real-time visualization of localized corrosion initiation and propagation."></button></div>
+      </section>
+      <section class="page scroll-page" id="publications" aria-label="Publication" hidden>
+        <div class="page-wrap publication-wrap">
+          <div class="pub-sticky-head"><h1 class="page-title">Publication</h1><a aria-label="Open Google Scholar profile" class="scholar-link" id="scholar-link" href="https://scholar.google.co.kr/citations?user=XxsN8wYAAAAJ&amp;hl" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="scholar-icon">G</span><span>Google Scholar</span></a></div>
+          <div class="publications-layout">
+            <aside aria-label="Publication years" class="yearnav" id="yearnav"></aside>
+            <div class="papers">
+              <div class="pub-controls"><label class="sr-only" for="pub-search">Search publications</label><input id="pub-search" placeholder="Search title, author or journal" type="search"><label class="sr-only" for="pub-year">Publication year</label><select id="pub-year"><option value="all">All years</option></select></div>
+              <div aria-live="polite" class="result-count" id="result-count"></div>
+              <div id="paper-groups"></div>
+              <p class="empty" id="no-results" hidden>No publications match your search.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="access" aria-label="Access" hidden>
+        <div class="access-current">
+          <div class="access-top"><h1 class="page-title">Access</h1><a class="map-link" id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=35.24166760543003%2C128.69939205921432" rel="noopener noreferrer" target="_blank">Google Maps ↗</a></div>
+          <div class="access-map-stage"><figure class="campus-guide"><img alt="Aerial campus map of Changwon National University" src="assets/campus.webp" id="campus-image"><a aria-label="Engineering Building 2, department website" class="building-pointer" id="building-link" href="https://www.changwon.ac.kr/msm/main.do" rel="noopener noreferrer" target="_blank"><span class="building-en">Engineering Building 2 ↗</span><small lang="ko">제2공학관</small></a></figure></div>
+          <div class="access-details"><address id="address">20 Changwondaehak-ro, Uichang-gu, Changwon-si<br>Gyeongsangnam-do 51140, Republic of Korea</address><a class="coordinates" id="coordinate-link" href="https://www.google.com/maps/search/?api=1&amp;query=35.24166760543003%2C128.69939205921432" rel="noopener noreferrer" target="_blank"><span id="coordinates">35.24166760543003, 128.69939205921432</span><small>Google Maps coordinates</small></a></div>
+        </div>
+      </section>
+      <noscript><p class="noscript">Enable JavaScript to view the full research group website.</p></noscript>
+    </main>
+  </div>
+  <dialog class="image-dialog" aria-label="Research figure" id="image-dialog"><div class="dialog-bar"><strong>Research overview</strong><button type="button" id="close-image">Close</button></div><div class="dialog-image"><img id="expanded-image" alt="Expanded research overview"></div></dialog>
+</body></html>
