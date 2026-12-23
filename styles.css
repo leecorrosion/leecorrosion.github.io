@@ -27,3 +27,14 @@
 @media(max-width:360px){.home-affiliation{font-size:calc(13px * var(--home-affil-scale))}.access-details address{font-size:calc(12px * var(--access-text-scale))}}
 @media(max-width:820px) and (max-height:450px) and (orientation:landscape){.brand-name{font-size:calc(15px * var(--brand-scale))}.home-name{font-size:calc(clamp(30px,5.3vw,40px) * var(--home-title-scale))}.home-pi{font-size:calc(14px * var(--home-pi-scale))}.home-affiliation{font-size:calc(12px * var(--home-affil-scale))}.access-details address,.coordinates{font-size:calc(10px * var(--access-text-scale))}}
 @media(min-width:821px) and (max-height:450px){.home-name{font-size:calc(clamp(30px,4.2cqw,50px) * var(--home-title-scale))}.home-affiliation{font-size:calc(13px * var(--home-affil-scale))}}
+
+/* Related-blue member classification, with distinct lightness and contrast. */
+.faculty .group-label{background:#074f8b;color:#fff}
+.students .group-label{background:#466f9a;color:#fff}
+.alumni .group-label{background:#d7e3ee;color:#304e69;box-shadow:inset 4px 0 #809bb5}
+.home-copy,#home-pi,#home-title,#home-affiliation,#brand-name,#brand-affiliation,.group-label,.page-title,.pi-identity,.pi-affil,.timeline-row>*,.member-row .name,.member-row .duration,.paper-title,.paper-meta,#address,#building-en,#building-ko,#coordinates{white-space:pre-line;overflow-wrap:anywhere}
+.home-copy{max-width:100%}
+
+/* Keep the map marker legible */
+#building-en,#building-ko{white-space:pre;overflow-wrap:normal;word-break:keep-all}
+.building-pointer.pointer-left{transform:translate(-8%,calc(-100% - 12px))}.building-pointer.pointer-left::after{left:4%;right:auto}
