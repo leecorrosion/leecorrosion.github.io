@@ -15,7 +15,7 @@ window.LAB_CONTENT = {
     "researchImageScale": 100,
     "campusImageScale": 100,
     "memberTextScale": 85,
-    "publicationTextScale": 100,
+    "publicationTextScale": 85,
     "accessTextScale": 100,
     "memberHeading": "Member",
     "publicationHeading": "Publication",
