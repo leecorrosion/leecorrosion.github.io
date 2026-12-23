@@ -18,7 +18,7 @@
 .home-name{font-size:calc(clamp(35px,5.4cqw,69px) * var(--home-title-scale));overflow-wrap:anywhere}.home-pi{font-size:calc(clamp(16px,1.65vw,22px) * var(--home-pi-scale));overflow-wrap:anywhere}.home-affiliation{font-size:calc(clamp(13px,1.35vw,17px) * var(--home-affil-scale));overflow-wrap:anywhere}
 .home-image-slot img{max-width:calc(100% * var(--home-image-scale));max-height:calc(100% * var(--home-image-scale));width:auto;height:auto;object-fit:contain}
 .research-picture img{width:calc(100% * var(--research-image-scale));height:calc(100% * var(--research-image-scale));max-height:100%;object-fit:contain}
-.campus-guide{width:min(calc(100cqw * var(--campus-image-scale)),calc(100cqh * var(--campus-ratio) * var(--campus-image-scale)));aspect-ratio:var(--campus-ratio)}.building-pointer{left:var(--marker-x);top:var(--marker-y)}
+.campus-guide{width:min(calc(100cqw * var(--campus-image-scale)),calc(100cqh * var(--campus-ratio) * var(--campus-image-scale)),var(--campus-native,10000px));aspect-ratio:var(--campus-ratio)}.building-pointer{left:var(--marker-x);top:var(--marker-y)}
 .pi-record h2{font-size:calc(clamp(19px,2.3vw,28px) * var(--member-text-scale))}.timeline-row{font-size:calc(13px * var(--member-text-scale))}.member-row .name{font-size:calc(17px * var(--member-text-scale))}.member-row .duration{font-size:calc(13px * var(--member-text-scale))}.alumni .member-row .name{font-size:calc(14.5px * var(--member-text-scale))}.alumni .member-row .duration{font-size:calc(11.5px * var(--member-text-scale))}
 .paper-title{font-size:calc(16px * var(--paper-text-scale))}.paper-meta{font-size:calc(13px * var(--paper-text-scale))}.access-details address{font-size:calc(clamp(12px,1.35vw,16px) * var(--access-text-scale))}.coordinates{font-size:calc(clamp(11px,1.1vw,14px) * var(--access-text-scale))}
 .pub-sticky-head .page-title{white-space:normal;min-width:0;overflow-wrap:anywhere}.access-top .page-title,.group-label{overflow-wrap:anywhere}
@@ -38,3 +38,6 @@
 /* Keep the map marker legible */
 #building-en,#building-ko{white-space:pre;overflow-wrap:normal;word-break:keep-all}
 .building-pointer.pointer-left{transform:translate(-8%,calc(-100% - 12px))}.building-pointer.pointer-left::after{left:4%;right:auto}
+
+/* Keep original aspect ratio; avoid deliberate upsampling. */
+.research-picture img{width:auto;height:auto;max-width:calc(100% * var(--research-image-scale));max-height:calc(100% * var(--research-image-scale));object-fit:contain}.dialog-image img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}.dialog-image.zoomed img{width:auto;max-width:none;height:auto;max-height:none;margin:0 auto}.dialog-image:not(.zoomed){display:flex;align-items:center;justify-content:center}

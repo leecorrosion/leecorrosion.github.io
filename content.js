@@ -8,8 +8,8 @@ window.LAB_CONTENT = {
     ],
     "homeImage": "",
     "homeImageAlt": "Corrosion research group artwork",
-    "researchImage": "assets/research.webp",
-    "campusImage": "assets/campus.webp",
+    "researchImage": "assets/research-original.png",
+    "campusImage": "assets/campus-original.jpg",
     "scholarURL": "https://scholar.google.co.kr/citations?user=XxsN8wYAAAAJ&hl",
     "departmentURL": "https://www.changwon.ac.kr/msm/main.do",
     "address": [
