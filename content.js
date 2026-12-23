@@ -60,7 +60,7 @@ window.LAB_CONTENT = {
   },
   "profile": {
     "name": "Assoc. Prof. Dr. Jun-Seob Lee",
-    "korean": "이준섭",
+    "korean": "이 준 섭",
     "role": "Principal Investigator",
     "affiliation": "Changwon National University",
     "education": [
@@ -119,6 +119,10 @@ window.LAB_CONTENT = {
       {
         "period": "10.2024 – present",
         "detail": "Editorial Board, Corrosion Engineering, Science and Technology (SCIE)"
+      },
+      {
+        "period": "01.2027 – present",
+        "detail": "Vice President, The Corrosion Science Society of Korea"
       }
     ]
   },
