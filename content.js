@@ -1,22 +1,6 @@
-// Public website content. Edit values only; the layout is in styles.css.
+// Public website content. Edit values only.
 window.LAB_CONTENT = {
   "site": {
-    "homePI": "Prof. Jun-Seob Lee’s",
-    "affiliation": [
-      "Department of Materials Science and Metallurgy",
-      "Changwon National University"
-    ],
-    "homeImage": "",
-    "homeImageAlt": "Corrosion research group artwork",
-    "researchImage": "assets/research-original.png",
-    "campusImage": "assets/campus-original.jpg",
-    "scholarURL": "https://scholar.google.co.kr/citations?user=XxsN8wYAAAAJ&hl",
-    "departmentURL": "https://www.changwon.ac.kr/msm/main.do",
-    "address": [
-      "20 Changwondaehak-ro, Uichang-gu, Changwon-si",
-      "Gyeongsangnam-do 51140, Republic of Korea"
-    ],
-    "coordinates": "35.24166760543003, 128.69939205921432",
     "homeTitle": [
       "Corrosion",
       "Research Group"
@@ -44,7 +28,30 @@ window.LAB_CONTENT = {
     "pointerX": 90.1,
     "pointerY": 51.7,
     "researchAlt": "Research overview: Observing is believing. Real-time visualization of localized corrosion initiation and propagation.",
-    "campusAlt": "Aerial campus map of Changwon National University"
+    "campusAlt": "Aerial campus map of Changwon National University",
+    "homePI": "Prof. Jun-Seob Lee’s",
+    "affiliation": [
+      "Department of Materials Science and Metallurgy",
+      "Changwon National University"
+    ],
+    "homeImage": "",
+    "homeImageAlt": "Corrosion research group artwork",
+    "researchImage": "assets/research-original.png",
+    "campusImage": "assets/campus-original.jpg",
+    "scholarURL": "https://scholar.google.co.kr/citations?user=XxsN8wYAAAAJ&hl",
+    "departmentURL": "https://www.changwon.ac.kr/msm/main.do",
+    "address": [
+      "20 Changwondaehak-ro, Uichang-gu, Changwon-si",
+      "Gyeongsangnam-do 51140, Republic of Korea"
+    ],
+    "coordinates": "35.24166760543003, 128.69939205921432",
+    "visualLayout": {
+      "pc": {
+        "home-copy": {
+          "x": 0
+        }
+      }
+    }
   },
   "profile": {
     "name": "Assoc. Prof. Dr. Jun-Seob Lee",
