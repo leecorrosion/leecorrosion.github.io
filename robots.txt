@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leecorrosion.github.io/sitemap.xml
