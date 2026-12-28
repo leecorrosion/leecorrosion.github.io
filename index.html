@@ -185,7 +185,9 @@
         send('set','allow_google_signals',false);
         send('set','allow_ad_personalization_signals',false);
         send('js',new Date());
-        send('config',MID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:base,page_referrer:safeReferrer()});
+        // GA's configuration sends the first view. Manual views begin with subsequent menu changes.
+        lastPage = route();
+        send('config',MID,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_title:titles[lastPage] + ' | Lee Corrosion Research Group',page_location:base + (lastPage === 'home' ? '' : '#' + lastPage),page_referrer:safeReferrer()});
         const tag = document.createElement('script');
         tag.async = true;
         tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + MID;
